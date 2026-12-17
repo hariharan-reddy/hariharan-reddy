@@ -14,6 +14,7 @@ and Python to help businesses make faster, smarter decisions.
 ### 📊 Featured Projects
 | Project | Focus | Tools |
 |---|---|---|
+| [E-Commerce Order & Delivery Performance Analytics](https://github.com/hariharan-reddy/ecommerce-order-fulfilment-analytics) | KPI design, data validation & dashboards | MySQL, Power BI, Excel, PowerPoint |
 | [Digital Marketing Performance Analytics](https://github.com/hariharan-reddy/digital-marketing-analytics) | Campaign ROAS, channel & audience analysis, budget recommendations | SQL, Power BI |
 | [Zepto Business Strategy Report](https://github.com/hariharan-reddy/zepto-business-strategy-report) | Market analysis, SWOT, PESTLE | PowerPoint |
 | [Retail Revenue Analysis](https://github.com/hariharan-reddy/retail-revenue-excel-analysis) | Leadership decision-making | Excel, PowerPoint |
